@@ -52,8 +52,8 @@ Taken directly from `requirements.txt` and the imports in `app.py`:
 ## Installation
 
 ```bash
-git clone https://github.com/nishi-kasat/Automated-ML-Pipeline-with-Streamlit
-cd Automated-ML-Pipeline-with-Streamlit
+git clone https://github.com/nishi-kasat/automated-ml-pipeline
+cd automated-ml-pipeline
 pip install -r requirements.txt
 ```
 
